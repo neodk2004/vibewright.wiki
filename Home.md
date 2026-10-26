@@ -3,7 +3,7 @@
 # Vibewright – Handbuch
 
 *You vibe. It builds.* Diese Anleitung führt durch alles, was Vibewright kann – vom ersten Start bis zum fertigen Projekt.
-🇬🇧 English version: [user-guide.md](User-Guide-English) · Für Entwickler: [developer-guide.md](https://github.com/neodk2004/vibewright/blob/main/docs/developer-guide.md)
+🇬🇧 English version: [Vibewright – Manual](Home-English) · Für Entwickler: [developer-guide.md](https://github.com/neodk2004/vibewright/blob/main/docs/developer-guide.md)
 
 ![Cockpit](https://raw.githubusercontent.com/neodk2004/vibewright/main/docs/screenshots/cockpit.png)
 
